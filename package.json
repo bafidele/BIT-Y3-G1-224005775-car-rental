@@ -1,0 +1,27 @@
+{
+  "name": "primary",
+  "version": "1.0.0",
+  "description": "This is my car rental website project. Customers can create an account, look through the cars, request a rental, report that they have paid, and download a receipt after the administrator approves the payment. Staff manage the cars, customers, rental requests, and returns.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bafidele/BIT-Y3-G1-224005775-car-rental.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/bafidele/BIT-Y3-G1-224005775-car-rental/issues"
+  },
+  "homepage": "https://github.com/bafidele/BIT-Y3-G1-224005775-car-rental#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
