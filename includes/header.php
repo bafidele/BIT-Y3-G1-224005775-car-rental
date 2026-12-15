@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Online Car Rental System</title>
     <link rel="stylesheet" href="assets/style.css?v=20261116-login-register-prompt">
+    <script src="assets/js/analytics-init.js" defer></script>
 </head>
 <body>
     <video class="page-background-video" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1" poster="https://images.unsplash.com/photo-1556189250-72ba954cfc2b?auto=format&fit=crop&fm=jpg&q=80&w=2200">
